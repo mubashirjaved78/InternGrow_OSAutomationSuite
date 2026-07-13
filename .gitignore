@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+**/desktop.ini
+
+# Logs
+*.log
+
+# Exported results (user-generated, not part of source)
+Cortex_Extraction_*.txt
+Cortex_Scrape_*.txt
+
+# Test/demo folders users may create locally while trying the app
+Test_Folder/
